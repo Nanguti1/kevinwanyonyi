@@ -5,12 +5,12 @@ import { Briefcase, ChevronDown, ChevronUp } from "lucide-react";
 // Sample work history data
 const workHistory = [
   {
-    company: "Freelance",
-    role: "Senior Full-Stack Software Consultant",
+    company: "Independent Software Development Consultancy",
+    role: "Senior Full-Stack Software Development Consultant",
     period: "June 2023 — Present",
     startYear: 2023,
     endYear: "Present",
-    description: "Designs, builds, deploys and supports software for clients across several industries, usually owning a project from initial requirements through to production and beyond.",
+    description: "I design, build, deploy and support software for clients across several industries, usually owning a project from initial requirements through to production and beyond.",
     achievements: [
       "Took projects from requirements through to production, building systems clients rely on for day-to-day operations",
       "Architected Laravel and Django applications designed to handle growing user bases and data volumes",
@@ -30,7 +30,7 @@ const workHistory = [
     period: "May 2022 — May 2023",
     startYear: 2022,
     endYear: 2023,
-    description: "Developed and maintained enterprise applications, with a focus on reliability and security in production.",
+    description: "I developed and maintained enterprise applications, with a focus on reliability and security in production.",
     achievements: [
       "Developed Laravel systems",
       "Built RESTful APIs",
@@ -43,12 +43,12 @@ const workHistory = [
     ]
   },
   {
-    company: "MwalimuPLUS & Ajira Connect",
+    company: "MwalimuPLUS / Ajira Connect",
     role: "Software Developer",
     period: "October 2018 — April 2022",
     startYear: 2018,
     endYear: 2022,
-    description: "Designed and maintained web applications supporting education, recruitment, reporting, and workflow automation.",
+    description: "I designed and maintained web applications supporting education, recruitment, reporting, and workflow automation.",
     achievements: [
       "Developed applications using Laravel and Yii2",
       "Designed secure authentication systems",

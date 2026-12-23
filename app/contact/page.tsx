@@ -183,13 +183,13 @@ const ContactPage = () => {
                       <div className="w-full h-full rounded-full overflow-hidden">
                         <img
                           src="/kevin-wanyonyi-fullstack-software-developer.jpg"
-                          alt="Kevin Wafula Wanyonyi - Senior Full Stack Software Engineer"
+                          alt="Kevin Wafula Wanyonyi - Full Stack Software Developer"
                           className="w-full h-full object-cover"
                         />
                       </div>
                     </div>
                     <h3 className="text-xl font-bold mt-4">Kevin Wanyonyi</h3>
-                    <p className="text-gray-300">Senior Software Engineer</p>
+                    <p className="text-gray-300">Full Stack Software Developer</p>
                   </div>
                   <div className="flex justify-center gap-4 mb-6">
                     <a
@@ -217,7 +217,7 @@ const ContactPage = () => {
                       <Github size={18} />
                     </a>
                     <a
-                      href="https://linkedin.com/in/kevin-w-wanyonyi"
+                      href="https://www.linkedin.com/in/wanyonyi-kevin/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-blue-700 transition-colors"

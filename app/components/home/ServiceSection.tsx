@@ -3,43 +3,70 @@
 
 import { FadeIn } from "../animations/PageTransition";
 import { Code, Search, Wrench } from "lucide-react";
+import type { ReactNode } from "react";
 
-const services = [
+type ServiceLink = {
+  label: string;
+  url: string;
+};
+
+type Service = {
+  title: string;
+  description: string;
+  icon: ReactNode;
+  features: string[];
+  results?: string;
+  links?: ServiceLink[];
+};
+
+const services: Service[] = [
   {
     title: "Custom Software Development & Maintenance",
     description:
-      "We provide tailored software development and ongoing maintenance, ensuring your systems evolve with your business needs. From web applications to enterprise-level software, we deliver solutions that enhance efficiency and drive growth.",
+      "I design, build and maintain software around real business workflows — from web applications to business systems — and stay involved after launch to keep systems secure, available and straightforward to maintain.",
     icon: <Code size={28} />,
     features: [
-      "End-to-end software development from ideation to deployment.",
-      "Integration of cutting-edge technologies like AI and machine learning.",
-      "Regular updates and maintenance to keep your software secure and up-to-date.",
-      "Scalable solutions tailored to your specific business requirements.",
+      "End-to-end development from requirements and architecture through deployment and support.",
+      "Regular updates and maintenance to keep software secure and up-to-date.",
+      "Scalable solutions tailored to specific business requirements.",
+      "Documentation and handover so systems remain maintainable.",
     ],
   },
   {
-    title: "Search Engine Optimization (SEO)",
+    title: "Technical & On-Page SEO for E-commerce",
     description:
-      "Boost your online visibility with our expert SEO services. We optimize your website to rank higher on search engines, driving more traffic and potential customers to your business.",
+      "I handled SEO for 2B Gamers Store, a custom Laravel e-commerce platform.",
     icon: <Search size={28} />,
     features: [
-      "Comprehensive keyword research and analysis.",
-      "On-page optimization for better search engine ranking.",
-      "High-quality link building to enhance your site's authority.",
-      "Content creation strategies that engage and convert.",
-      "Regular performance monitoring and reporting.",
+      "Keyword research.",
+      "Technical SEO: crawlability, site speed, canonical tags, sitemaps and redirects.",
+      "Structured data.",
+      "On-page optimisation for product and category pages.",
+      "Content strategy.",
+      "Performance monitoring and reporting.",
+    ],
+    results: "Results: [ADD METRIC, e.g. organic traffic growth over X months]",
+    links: [
+      {
+        label: "2B Gamers Store case study",
+        url: "https://nanguti1.github.io/projects/2b-gamers-store/",
+      },
+      {
+        label: "2B Gamers Store",
+        url: "https://2bgamersstore.co.ke/",
+      },
     ],
   },
   {
     title: "Technical Maintenance & Support",
     description:
-      "Keep your digital assets running smoothly with our dedicated maintenance and support services, ensuring minimal downtime and maximum performance.",
+      "I keep digital systems running smoothly with proactive monitoring and support, aiming for minimal downtime and steady performance.",
     icon: <Wrench size={28} />,
     features: [
       "Proactive system monitoring and issue prevention.",
       "Rapid response to technical issues and emergencies.",
       "Regular security audits and vulnerability patching.",
-      "Performance optimization for speed and reliability.",
+      "Performance optimisation for speed and reliability.",
     ],
   },
 ];
@@ -51,12 +78,11 @@ export default function ServiceSection() {
         <FadeIn direction="up">
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              <span className="text-gradient">Professional Services</span> To
-              Accelerate Your Business
+              <span className="text-gradient">How I Can Help</span>
             </h2>
             <p className="text-xl text-gray-300">
-              Leveraging the latest technologies and industry best practices to
-              deliver exceptional solutions for your unique challenges.
+              What I can do for your project, based on 8+ years of building and
+              maintaining business systems.
             </p>
           </div>
         </FadeIn>
@@ -79,6 +105,29 @@ export default function ServiceSection() {
                     </li>
                   ))}
                 </ul>
+
+                {service.results && (
+                  <p className="mt-6 text-sm font-medium text-blue-400">
+                    {service.results}
+                  </p>
+                )}
+
+                {service.links && (
+                  <ul className="mt-4 space-y-2">
+                    {service.links.map((link) => (
+                      <li key={link.url}>
+                        <a
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm text-blue-400 hover:text-blue-300 transition-colors"
+                        >
+                          {link.label} →
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </FadeIn>
           ))}

@@ -61,7 +61,7 @@ const AboutPage = () => {
           <div className="relative z-10 text-center px-4">
             <FadeIn>
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-4">
-                <span className="text-gradient">Senior Full-Stack Engineer</span>
+                <span className="text-gradient">Full Stack Software Developer</span>
               </h1>
               <div className="flex flex-wrap justify-center gap-2 md:gap-4 text-lg md:text-2xl text-gray-300 mb-8">
                 <span className="inline-flex items-center px-3 py-1 bg-gray-800/50 backdrop-blur-sm rounded-full">
@@ -91,7 +91,7 @@ const AboutPage = () => {
 
                   <div className="space-y-6 text-gray-300">
                     <p>
-                      I am a Senior Full-Stack Software Developer with 8+ years of professional experience designing, developing, deploying, securing, and supporting enterprise software systems across insurance, healthcare-adjacent, telecommunications, education, recruitment, e-commerce, and business management sectors.
+                      I am a Full-Stack Software Developer with 8+ years of professional experience designing, developing, deploying, securing, and supporting business software systems across insurance, telecommunications, education, recruitment, e-commerce, and business management sectors.
                     </p>
 
                     <p>
@@ -123,13 +123,13 @@ const AboutPage = () => {
                       <div className="w-full h-full rounded-full overflow-hidden">
                         <img
                           src="/kevin-wanyonyi-fullstack-software-developer.jpg"
-                          alt="Kevin Wafula Wanyonyi - Senior Full Stack Software Engineer"
+                          alt="Kevin Wafula Wanyonyi - Full Stack Software Developer"
                           className="w-full h-full object-cover"
                         />
                       </div>
                     </div>
                     <h3 className="text-2xl font-bold mt-4">Kevin W. Wanyonyi</h3>
-                    <p className="text-gray-300 font-medium">Senior Full-Stack Software Consultant</p>
+                    <p className="text-gray-300 font-medium">Full Stack Software Developer</p>
                     <p className="text-gray-400 text-sm mt-1">0726 076 333</p>
                   </div>
 
@@ -159,7 +159,7 @@ const AboutPage = () => {
                       <Github size={18} />
                     </a>
                     <a
-                      href="https://linkedin.com/in/kevin-w-wanyonyi"
+                      href="https://www.linkedin.com/in/wanyonyi-kevin/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-blue-700 transition-colors"
@@ -178,7 +178,7 @@ const AboutPage = () => {
                     </a>
 
                     <a
-                      href="/KEVIN-W-WANYONYI-UPDATED-CV.pdf"
+                      href="/kevin-wanyonyi-cv.pdf"
                       download
                       className="flex items-center justify-center gap-2 py-3 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors"
                     >
@@ -226,10 +226,6 @@ const AboutPage = () => {
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
-                      Python
-                    </li>
-                    <li className="flex items-center">
-                      <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
                       JavaScript (ES6+)
                     </li>
                     <li className="flex items-center">
@@ -262,11 +258,7 @@ const AboutPage = () => {
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>
-                      Django
-                    </li>
-                    <li className="flex items-center">
-                      <span className="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>
-                      Node.js & Express.js
+                      Queues & Jobs (Laravel)
                     </li>
                   </ul>
                 </div>
@@ -286,7 +278,7 @@ const AboutPage = () => {
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-indigo-500 rounded-full mr-2"></span>
-                      Vue.js
+                      Inertia.js
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-indigo-500 rounded-full mr-2"></span>
@@ -322,7 +314,7 @@ const AboutPage = () => {
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-pink-500 rounded-full mr-2"></span>
-                      RESTful API Development
+                      RESTful API Development & Laravel Sanctum
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-pink-500 rounded-full mr-2"></span>
@@ -330,7 +322,7 @@ const AboutPage = () => {
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-pink-500 rounded-full mr-2"></span>
-                      Payment Integrations (M-Pesa)
+                      Payment Integrations (M-Pesa / Daraja)
                     </li>
                   </ul>
                 </div>
@@ -358,6 +350,10 @@ const AboutPage = () => {
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-amber-500 rounded-full mr-2"></span>
+                      GitHub Actions CI
+                    </li>
+                    <li className="flex items-center">
+                      <span className="w-2 h-2 bg-amber-500 rounded-full mr-2"></span>
                       DigitalOcean & AWS S3
                     </li>
                     <li className="flex items-center">
@@ -382,7 +378,7 @@ const AboutPage = () => {
                   <ul className="space-y-2 text-gray-300">
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2"></span>
-                      Unit Testing & Integration Testing
+                      Unit Testing & Integration Testing (PHPUnit & Pest)
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2"></span>
@@ -391,6 +387,10 @@ const AboutPage = () => {
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2"></span>
                       Performance & Query Optimization
+                    </li>
+                    <li className="flex items-center">
+                      <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2"></span>
+                      Technical & On-Page SEO
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2"></span>
@@ -427,6 +427,38 @@ const AboutPage = () => {
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>
                       CMS Platforms
+                    </li>
+                  </ul>
+                </div>
+              </StaggerItem>
+
+              {/* Working Knowledge */}
+              <StaggerItem>
+                <div className="glass-effect p-6 rounded-2xl border border-white/10 h-full shadow-lg">
+                  <div className="flex items-center mb-4">
+                    <Code className="text-gray-400 mr-3" size={24} />
+                    <h3 className="text-xl font-bold">Working Knowledge</h3>
+                  </div>
+                  <p className="text-sm text-gray-400 mb-4">
+                    Technologies I have used on smaller projects but do not claim
+                    deep expertise in.
+                  </p>
+                  <ul className="space-y-2 text-gray-300">
+                    <li className="flex items-center">
+                      <span className="w-2 h-2 bg-gray-500 rounded-full mr-2"></span>
+                      Python
+                    </li>
+                    <li className="flex items-center">
+                      <span className="w-2 h-2 bg-gray-500 rounded-full mr-2"></span>
+                      Django
+                    </li>
+                    <li className="flex items-center">
+                      <span className="w-2 h-2 bg-gray-500 rounded-full mr-2"></span>
+                      Express.js
+                    </li>
+                    <li className="flex items-center">
+                      <span className="w-2 h-2 bg-gray-500 rounded-full mr-2"></span>
+                      Vue.js
                     </li>
                   </ul>
                 </div>

@@ -9,6 +9,9 @@ import {
 import { Users } from "lucide-react";
 import { motion } from "framer-motion";
 
+// Set to true to restore the collaborators section.
+const SHOW_COLLABORATORS = false;
+
 type Collaborator = {
   name: string;
   role: string;
@@ -20,25 +23,25 @@ const collaborators: Collaborator[] = [
     name: "Patrick Wakasiaka",
     role: "Lead Graphic, Product and UX/UI Designer",
     description:
-      "Patrick brings creative expertise in graphic design, product development, and UX/UI, enhancing our projects with visually stunning and user-friendly designs.",
+      "Patrick brings creative expertise in graphic design, product development, and UX/UI, enhancing projects with visually stunning and user-friendly designs.",
   },
   {
     name: "Johnmark Odoyo",
     role: "Content Writer",
     description:
-      "Johnmark writes engaging content that communicates our message effectively, capturing the essence of each project.",
+      "Johnmark writes engaging content that communicates the project message effectively, capturing the essence of each project.",
   },
   {
     name: "Brian Mulunda",
     role: "Senior Backend Software Engineer",
     description:
-      "Brian builds reliable backend systems, ensuring our applications are secure and perform flawlessly.",
+      "Brian builds reliable backend systems, ensuring applications are secure and perform flawlessly.",
   },
   {
     name: "Victor Odhiambo",
     role: "Senior Software Engineer",
     description:
-      "Victor develops complex software solutions, driving our projects to successful completion.",
+      "Victor develops complex software solutions, driving projects to successful completion.",
   },
   {
     name: "Andrew Ananda",
@@ -50,7 +53,7 @@ const collaborators: Collaborator[] = [
     name: "Emmanuel Wanyonyi",
     role: "Junior Software Developer",
     description:
-      "Emmanuel contributes fresh ideas and provides support across various projects, bringing enthusiasm to the team.",
+      "Emmanuel contributes fresh ideas and provides support across various projects, bringing enthusiasm and energy.",
   },
 ];
 
@@ -80,6 +83,10 @@ function getAvatarColor(name: string): string {
 }
 
 export default function CollaboratorsSection() {
+  if (!SHOW_COLLABORATORS) {
+    return null;
+  }
+
   return (
     <section className="section-padding">
       <div className="container-custom">
