@@ -8,16 +8,16 @@ import WorkHistory from "./components/home/WorkHistory";
 import CollaboratorsSection from "./components/home/CollaboratorsSection";
 
 export const metadata: Metadata = {
-  title: "Kevin Wafula Wanyonyi | Senior Full Stack Software Engineer",
+  title: "Kevin Wafula Wanyonyi | Full Stack Software Developer",
   description:
-    "Kevin Wafula Wanyonyi is a Senior Full Stack Software Engineer based in Nairobi, Kenya with 8+ years of experience in Laravel, Next.js, React, and system architecture.",
+    "Kevin W. Wanyonyi is a Full Stack Software Developer based in Nairobi, Kenya with 8+ years of experience building secure, API-driven business systems in Laravel, React and TypeScript.",
   keywords: [
-    "Senior Full Stack Software Engineer",
+    "Full Stack Software Developer",
     "Laravel Developer",
     "Next.js Developer",
     "Kenya",
     "Web Development",
-    "System Architecture",
+    "Software Development",
   ],
   alternates: {
     canonical: "/",

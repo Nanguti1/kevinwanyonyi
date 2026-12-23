@@ -2,22 +2,22 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About | Kevin Wafula Wanyonyi",
-  description: "Learn about Kevin Wafula Wanyonyi, a Senior Full Stack Software Engineer from Kenya with 8+ years of experience in Laravel, Next.js, React, and system architecture.",
+  description: "Learn about Kevin Wafula Wanyonyi, a Full Stack Software Developer from Kenya with 8+ years of experience in Laravel, React, and TypeScript.",
   keywords: [
     "About Kevin Wanyonyi",
-    "Senior Full Stack Software Engineer Kenya",
+    "Full Stack Software Developer Kenya",
     "Laravel Developer Profile",
     "Next.js Developer Portfolio",
     "Web Developer Kenya",
-    "Software Engineer Biography",
+    "Software Developer Biography",
   ],
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: "About Kevin Wafula Wanyonyi",
-    description: "Learn about Kevin Wafula Wanyonyi, a Senior Full Stack Software Engineer from Kenya with 8+ years of experience.",
-    url: "https://wanyonyi.co.ke/about",
+    description: "Learn about Kevin Wafula Wanyonyi, a Full Stack Software Developer from Kenya with 8+ years of experience.",
+    url: "https://www.wanyonyi.co.ke/about",
   },
 };
 

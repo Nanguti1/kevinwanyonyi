@@ -1,6 +1,6 @@
 // src/components/common/Footer.tsx
 import Link from "next/link";
-import { Github, Twitter, Linkedin, Instagram, Mail } from "lucide-react";
+import { Github, Twitter, Linkedin, Mail } from "lucide-react";
 import { FadeIn } from "../animations/PageTransition";
 
 export default function Footer() {
@@ -10,12 +10,7 @@ export default function Footer() {
     {
       name: "GitHub",
       icon: <Github size={20} />,
-      url: "https://github.com/nanguti",
-    },
-    {
-      name: "GitHub (Personal)",
-      icon: <Github size={20} />,
-      url: "https://github.com/nanguti1",
+      url: "https://github.com/Nanguti1",
     },
     {
       name: "X (Twitter)",
@@ -25,12 +20,7 @@ export default function Footer() {
     {
       name: "LinkedIn",
       icon: <Linkedin size={20} />,
-      url: "https://linkedin.com/in/kevin-w-wanyonyi",
-    },
-    {
-      name: "Instagram",
-      icon: <Instagram size={20} />,
-      url: "https://instagram.com/kevin_nanguti",
+      url: "https://www.linkedin.com/in/wanyonyi-kevin/",
     },
     {
       name: "Email",
@@ -58,8 +48,8 @@ export default function Footer() {
                 <span className="text-white"> WANYONYI</span>
               </Link>
               <p className="mt-4 text-gray-400 max-w-md">
-                Full Stack Software Developer based in Nairobi, Kenya with over
-                6 years of experience in Laravel, Next.js, and more.
+                Full Stack Software Developer based in Nairobi, Kenya with 8+
+                years of experience in Laravel, React, and more.
               </p>
             </div>
 
@@ -97,7 +87,7 @@ export default function Footer() {
                   </a>
                 ))}
               </div>
-              <p className="mt-4 text-gray-400">g.nangutu@gmail.com</p>
+              <p className="mt-4 text-gray-400">g.nanguti@gmail.com</p>
             </div>
           </div>
         </FadeIn>

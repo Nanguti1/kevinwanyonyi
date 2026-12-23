@@ -12,15 +12,15 @@ const fontSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://wanyonyi.co.ke"),
+  metadataBase: new URL("https://www.wanyonyi.co.ke"),
   title: {
-    default: "Kevin Wafula Wanyonyi – Senior Full Stack Software Engineer",
+    default: "Kevin Wafula Wanyonyi – Full Stack Software Developer",
     template: "%s | Kevin Wafula Wanyonyi",
   },
   description:
-    "Kevin Wafula Wanyonyi is a Senior Full Stack Software Engineer with 7+ years of experience specializing in Laravel, Next.js, React, and scalable enterprise applications.",
+    "Kevin W. Wanyonyi is a Full Stack Software Developer with 8+ years of experience building secure, API-driven business systems in Laravel, React and TypeScript.",
   keywords: [
-    "Senior Full Stack Software Engineer",
+    "Full Stack Software Developer",
     "Laravel developer in Kenya",
     "Next.js developer in Kenya",
     "Tailwind CSS developer",
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
     "Web Developer Kenya",
     "Laravel expert Kenya",
     "Next.js portfolio",
-    "Freelance developer Kenya",
+    "Software Developer Kenya",
     "Hire Laravel Developer Kenya",
     "Hire Next.js Developer Kenya",
   ],
-  authors: [{ name: "Kevin Wafula Wanyonyi", url: "https://wanyonyi.co.ke" }],
+  authors: [{ name: "Kevin Wafula Wanyonyi", url: "https://www.wanyonyi.co.ke" }],
   creator: "Kevin Wafula Wanyonyi",
   publisher: "Kevin Wafula Wanyonyi",
   themeColor: "#0f172a",
@@ -42,36 +42,32 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "/",
-    languages: {
-      en: "/en",
-      sw: "/sw",
-    },
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://wanyonyi.co.ke",
-    title: "Kevin Wafula Wanyonyi – Senior Full Stack Software Engineer",
+    url: "https://www.wanyonyi.co.ke",
+    title: "Kevin Wafula Wanyonyi – Full Stack Software Developer",
     description:
-      "Kevin Wafula Wanyonyi is a Senior Full Stack Software Engineer with 7+ years of experience in Laravel, PHP, Next.js, React, and system architecture.",
+      "Kevin W. Wanyonyi is a Full Stack Software Developer with 8+ years of experience building secure, API-driven business systems in Laravel, React and TypeScript.",
     siteName: "Kevin Wafula Wanyonyi - Portfolio",
     images: [
       {
         url: "/kevin-wanyonyi-fullstack-software-developer.jpg",
         width: 1200,
         height: 630,
-        alt: "Kevin Wafula Wanyonyi - Senior Full Stack Software Engineer",
+        alt: "Kevin Wafula Wanyonyi - Full Stack Software Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kevin Wafula Wanyonyi – Senior Full Stack Software Engineer",
+    title: "Kevin Wafula Wanyonyi – Full Stack Software Developer",
     description:
-      "Kevin Wafula Wanyonyi is a Senior Full Stack Software Engineer focusing on Laravel, Next.js, and system architecture. View portfolio, hire or connect.",
+      "Kevin W. Wanyonyi is a Full Stack Software Developer with 8+ years of experience building secure, API-driven business systems in Laravel, React and TypeScript.",
     images: ["/kevin-wanyonyi-fullstack-software-developer.jpg"],
-    site: "@kevinwanyonyi",
-    creator: "@kevinwanyonyi",
+    site: "@profnanguti",
+    creator: "@profnanguti",
   },
   robots: {
     index: true,
@@ -99,16 +95,17 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Kevin Wafula Wanyonyi",
-  url: "https://wanyonyi.co.ke",
+  url: "https://www.wanyonyi.co.ke",
+  email: "g.nanguti@gmail.com",
   sameAs: [
-    "https://github.com/nanguti",
-    "https://linkedin.com/in/kevin-w-wanyonyi",
-    "https://twitter.com/profnanguti",
+    "https://github.com/Nanguti1",
+    "https://www.linkedin.com/in/wanyonyi-kevin/",
+    "https://x.com/profnanguti",
   ],
-  jobTitle: "Senior Full Stack Software Engineer",
+  jobTitle: "Full Stack Software Developer",
   worksFor: {
     "@type": "Organization",
-    name: "Freelance",
+    name: "Independent Software Development Consultancy",
   },
   address: {
     "@type": "PostalAddress",
@@ -120,7 +117,7 @@ const structuredData = {
     name: "Bachelor of Computer Science",
   },
   description:
-    "Kevin Wafula Wanyonyi is a Senior Full Stack Software Engineer from Kenya with 7+ years of expertise in Laravel, Next.js, React, Tailwind CSS, MySQL, and system architecture.",
+    "Kevin Wafula Wanyonyi is a Full Stack Software Developer from Kenya with 8+ years of experience building web applications and business systems in Laravel, React, and TypeScript.",
 };
 
 export default function RootLayout({
